@@ -1,0 +1,41 @@
+algorithme analysephrase
+
+variable:
+c:caractere
+nbcar:entier
+nbmots:entier
+nbvoy:entier
+
+début
+// initialisation des variables
+nbcar:1
+nbmots:1
+nbvoy:1
+
+lire(c)
+tant que c !='.' faire
+
+//compter les cracteres
+nbcar <- nbcar + 1
+finsi
+//compter les mots(chaque espace indique un nouveau mot)
+si c =' ' alors
+    nbmots<- nbmots + 1
+    finsi
+
+    //compter les voyelles
+    si c = "a" ou c ="e" ou c ="i" ou c ="o" ou c ="u"
+       c = "A" ou c ="E" ou c ="I" ou c ="O" ou c ="U"
+nbvoy <- nbvoy + 1
+
+finsi
+lire(c)
+
+fintantque
+
+//restitution des resultats
+ecrire("la longueur est: " , nbcar)
+ecrire("le nombre de mots est" , nbmots)
+ecrire("le nombre de voyelle est" , nbvoy)
+
+fin
